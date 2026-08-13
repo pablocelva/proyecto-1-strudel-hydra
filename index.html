@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Audio + Visuales | Strudel + Hydra</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Canvas de Hydra (a pantalla completa via CSS) -->
+  <canvas id="hydra-canvas"></canvas>
+
+  <!-- UI de control -->
+  <div id="controls">
+    <button id="btn-play">▶ PLAY</button>
+    <button id="btn-stop">⏹ STOP</button>
+    <button id="btn-mic">🎤 MIC</button>
+  </div>
+
+  <!-- 1. Strudel: motor de audio (carga primero) -->
+  <script src="https://unpkg.com/@strudel/web@latest"></script>
+
+  <!-- 2. Strudel.js: patrones y lógica de audio -->
+  <script src="js/strudel.js"></script>
+
+  <!-- 3. Hydra: motor de visuales (carga después de Strudel) -->
+  <script src="https://unpkg.com/hydra-synth@latest"></script>
+
+  <!-- 4. Hydra.js: lógica de visuales -->
+  <script src="js/hydra.js"></script>
+</body>
+</html>
